@@ -1,8 +1,12 @@
 Welcome to the wiki!
 
+Problem to solve:
+
+How service providers build a Practical Privacy-preserving TEE that can ensure the privacy of both data providers and code providers, i.e., a solution that enables a user to verify whether a remote service (such as MLasS) has the properties of confidentiality (and integrity) without touching the binary/source code?
+
 Goal(s):
 
-Protecting data during it being processed by a code provider (maybe malicious) who does not want disclose the details of the code.
+Protecting data during it being processed by a code provider (maybe malicious) who does not want to disclose the details of the code.
 
 Threat Model:
 
