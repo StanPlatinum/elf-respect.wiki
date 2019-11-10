@@ -1,4 +1,4 @@
-Welcome to the dyninst_in_enclave wiki!
+Welcome to the wiki!
 
 Goal(s):
 
