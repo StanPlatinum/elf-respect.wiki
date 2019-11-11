@@ -150,4 +150,17 @@ make
 
 ***
 
+Using RA:
+
+```
+cd sgx-ra/
+./bootstrap
+./configure --with-openssldir=/opt/openssl/1.1.0i
+make
+./run-client
+./run-server
+```
+
+***
+
 ## GL and HF!
