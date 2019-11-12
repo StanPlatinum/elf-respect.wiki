@@ -60,33 +60,17 @@ make
  - The entry function is `void enclave()`.
  - The return of an enclave should be `enclave_exit();`.
 
-#### Build compilers
-
- - Before getting your source code, you should build the following tools.
-
-##### Build llvm/clang
+#### Build llvm&clang
 
 ```
-git clone https://github.com/StanPlatinum/llvm-project.git
-cd llvm-project
+git clone https://github.com/StanPlatinum/proofGen.git
+cd proofGen
 mkdir build && cd build
-cmake -DLLVM_ENABLE_PROJECTS=clang -DLLVM_TARGETS_TO_BUILD="X86" -G "Ninja" ../llvm
-ninja
-```
- - This step may take some time...
- - Please modify $(LLVM_PATH) in `dynamic-loader-checker/target-program/Makefile` to where the LLVM is cloned.
- 
-##### Build our customized assembler
-
-```
-git clone https://github.com/StanPlatinum/llvm-assembler.git
-cd llvm-assembler
-mkdir build && cd build
-cmake -DLLVM_ENABLE_PROJECTS=clang -DLLVM_TARGETS_TO_BUILD="X86" -G "make" ../llvm
-make -j4
+cmake -DLLVM_ENABLE_PROJECTS=clang -DLLVM_TARGETS_TO_BUILD="X86" -G "Unix Makefiles" ../llvm
+make
 ```
 
- - Please modify $(CC4AS) in `dynamic-loader-checker/target-program/Makefile` to where the our assembler is cloned.
+ - Please modify $(CC) in `dynamic-loader-checker/target-program/Makefile` to where the our compiler is cloned.
 
 #### Prepare the pre-link relocatable binary
 
