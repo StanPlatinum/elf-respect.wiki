@@ -127,7 +127,7 @@ make
 *You can totally use our toolset to evaluate any other C/C++ programs.
  
  - Firstly, modify your program. You can refer to [here](#generate-target-binary-from-source-code). And put your target unmodified program $(TARGET_NAME).c(.cpp) in `ShadowStackCFI/`.
- - Secondly, according to the Readme in ShadowStackCFI/, run `1.sh` or `run.sh` to generate a directory whose name is $(TARGET_NAME), which includes 5 files in the directory. Copy the dir $(TARGET_NAME) to `dynamic-loader-checker/target-program/`. Run `make` in `dynamic-loader-checker/target-program/` to generate the `program` in `dynamic-loader-checker/`.
+ - Secondly, according to the Readme in ShadowStackCFI/, follow the instructions to generate a directory whose name is $(TARGET_NAME), which includes 5 files in the directory. Copy the dir $(TARGET_NAME) to `dynamic-loader-checker/target-program/`. Run `make` in `dynamic-loader-checker/target-program/` to generate the `program` in `dynamic-loader-checker/`.
  - Thirdly, run `make` in `dynamic-loader-checker/` to generate the SGX app that can provide your service. Simply run `./app` to get what you want. If your code has data leakage behaviors, the SGX app would failed.
 
 *To re-generate the program, please do `make clean` in both `dynamic-loader-checker/target-program/` and `dynamic-loader-checker/` directories.
