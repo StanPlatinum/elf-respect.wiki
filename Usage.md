@@ -51,7 +51,7 @@ make
 ## Usage:
 
  - To use the prototype, users should first know we have provided a code generator (using LLVM and some linking scripts) and a code execution environment (using Intel SGX).
- - Then users should prepare a crafted source code (in C/C++) for proof generation using our compiler toolset.
+ - Then users should prepare a crafted source code (in C) for proof generation using our compiler toolset.
  
 ### Generate target binary from source code
  
