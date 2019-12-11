@@ -12,8 +12,8 @@ Threat Model:
 
 The client (data provider) uploads his/her sensitive data onto a Server (code provider) for data processing tasks.
 
-1. We assume that the data and the code are both encrypted and intact before the enclave starts to run the data-processing application.
+1. We believe in Intel SGX, which could be seen as a trusted third party.
 
-2. We believe in Intel SGX, which could be seen as a trusted third party.
+2. We assume that the data and the code can be both encrypted and intact before the bootstrap enclave running the data-processing application. And we assume that the Ecall(s)/Ocall(s) of the bootstrap enclave are public and can be audited/attested.
 
-3. The data provider is relatively benign and won't do something to jeopardize the data privacy, e.g., sending some malicious input (triggering some unexpected attack behavior) into the code.
+3. The data provider is relatively benign and won't do something (such as DOP) to jeopardize the data privacy, e.g., sending some malicious input (triggering some unexpected attack behavior) into the code.
