@@ -57,7 +57,7 @@ make
  
 #### Write a crafted SGX application 
 
- - The entry function is `void enclave()`.
+ - The entry function is `void enclave_main()`.
  - The return of an enclave should be `enclave_exit();`.
 
 #### Build llvm&clang
